@@ -1,0 +1,21 @@
+app_name: MMMeta
+environment: production
+database_url: postgresql+asyncpg://mmmeta:mmmeta@postgres:5432/mmmeta
+plugin_paths:
+  - ./plugins
+storage:
+  artifact_root: /var/lib/mmmeta/artifacts
+  export_root: /var/lib/mmmeta/exports
+providers:
+  default_provider: openai
+  request_timeout_seconds: 180
+  max_concurrency: 8
+security:
+  api_keys:
+    - replace-me
+  jwt_secret: replace-me
+  rate_limit_per_minute: 300
+queue:
+  poll_interval_seconds: 0.5
+  max_parallel_jobs: 4
+

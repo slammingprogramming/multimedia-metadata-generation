@@ -1,0 +1,30 @@
+Create a JSON response containing all data necessary for a new upload platform entry
+based on the transcript (and any provided metadata context).
+
+Use the metadata only to understand the type of content, not to copy or restate it.
+
+Return JSON in this exact structure:
+
+{
+  "title": "A short, catchy, human-friendly title generated from the transcript",
+  "description": "A full, natural, upload-ready description summarizing what happens in the video, including any notable topics or people, with good flow and formatting for publishing.",
+  "summary": "One-sentence summary",
+  "language": "Detected primary language",
+  "tags": ["keyword1", "keyword2", "keyword3"],
+  "categories": ["category1", "category2"],
+  "upload_ready": true,
+  "insights": {
+    "tone": "formal/informal/humorous/etc.",
+    "main_topics": ["topic1", "topic2"],
+    "estimated_audience": "gamers / vlog viewers / educational",
+    "key_moments": [
+      {"timestamp": "00:00:05", "note": "funny intro"},
+      {"timestamp": "00:01:12", "note": "main highlight"}
+    ]
+  }
+}
+
+Rules:
+- Do NOT include markdown, code fences, or any text outside the JSON.
+- Do NOT repeat existing metadata values directly.
+- Base all creative and descriptive fields primarily on the transcript.

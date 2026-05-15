@@ -1,0 +1,2 @@
+[console_scripts]
+mmmeta = mmmeta.cli.main:app

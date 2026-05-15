@@ -1,0 +1,99 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmmeta"
+version = "0.1.0"
+description = "Production-grade multimedia metadata generation platform"
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+authors = [{ name = "OpenAI Codex" }]
+dependencies = [
+  "alembic>=1.14.0",
+  "aiosqlite>=0.20.0",
+  "fastapi>=0.115.0",
+  "httpx>=0.28.0",
+  "numpy>=2.1.0",
+  "orjson>=3.10.0",
+  "packaging>=24.2",
+  "Pillow>=11.0.0",
+  "prometheus-client>=0.21.0",
+  "pydantic>=2.10.0",
+  "pydantic-settings>=2.7.0",
+  "PyJWT>=2.10.0",
+  "PyYAML>=6.0.2",
+  "rich>=13.9.0",
+  "SQLAlchemy>=2.0.36",
+  "structlog>=24.4.0",
+  "tenacity>=9.0.0",
+  "typer>=0.15.0",
+  "uvicorn>=0.34.0",
+  "watchdog>=6.0.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "coverage>=7.6.0",
+  "mypy>=1.13.0",
+  "pytest>=8.3.0",
+  "pytest-asyncio>=0.24.0",
+  "ruff>=0.8.0",
+  "types-PyYAML>=6.0.12.20250516"
+]
+gpu = [
+  "torch>=2.5.0"
+]
+vector = [
+  "chromadb>=0.5.20",
+  "faiss-cpu>=1.9.0",
+  "qdrant-client>=1.12.0"
+]
+postgres = [
+  "asyncpg>=0.30.0",
+  "psycopg[binary]>=3.2.0"
+]
+parquet = [
+  "pyarrow>=18.0.0"
+]
+
+[project.scripts]
+mmmeta = "mmmeta.cli.main:app"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+src = ["src", "tests"]
+exclude = [
+  "convert_srts_to_metadata.py",
+  "convert_srts_to_metadata (2).py",
+  "test.py"
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM", "ASYNC"]
+ignore = ["ASYNC110", "ASYNC240", "E501", "N811"]
+
+[tool.ruff.lint.per-file-ignores]
+"migrations/**" = ["I001"]
+"src/mmmeta/api/**/*.py" = ["B008"]
+
+[tool.mypy]
+python_version = "3.13"
+plugins = []
+strict = true
+warn_unused_configs = true
+packages = ["mmmeta"]
+exclude = ['^(convert_srts_to_metadata(\s\(2\))?\.py|test\.py)$']

@@ -1,0 +1,18 @@
+### Health
+GET http://127.0.0.1:8080/health
+
+### List assets
+GET http://127.0.0.1:8080/assets
+x-api-key: dev-key
+
+### Ingest
+POST http://127.0.0.1:8080/assets/ingest
+x-api-key: dev-key
+content-type: application/json
+
+{
+  "paths": ["examples/sample_data"],
+  "recursive": true,
+  "enqueue": true
+}
+

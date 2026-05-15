@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      MMMETA_DATABASE_URL: sqlite+aiosqlite:///./data/mmmeta.db
+      MMMETA_SECURITY__API_KEYS: '["dev-key"]'
+    volumes:
+      - ./data:/app/data
+      - ./plugins:/app/plugins
+

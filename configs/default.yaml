@@ -1,0 +1,46 @@
+app_name: MMMeta
+environment: development
+database_url: sqlite+aiosqlite:///./data/mmmeta.db
+plugin_paths:
+  - ./plugins
+storage:
+  artifact_root: ./data/artifacts
+  export_root: ./data/exports
+providers:
+  default_provider: openai
+  request_timeout_seconds: 120
+  max_concurrency: 4
+security:
+  api_keys:
+    - dev-key
+  rate_limit_per_minute: 120
+queue:
+  poll_interval_seconds: 1.0
+  max_parallel_jobs: 2
+ingest:
+  supported_extensions:
+    - .mp4
+    - .mkv
+    - .mov
+    - .webm
+    - .avi
+    - .mp3
+    - .flac
+    - .wav
+    - .m4a
+    - .png
+    - .jpg
+    - .jpeg
+    - .gif
+    - .webp
+    - .json
+    - .srt
+    - .vtt
+    - .ass
+    - .txt
+    - .yaml
+    - .csv
+    - .xml
+    - .html
+    - .pdf
+

@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
+    environment:
+      MMMETA_DATABASE_URL: sqlite+aiosqlite:///./data/mmmeta.db
+    volumes:
+      - ./data:/app/data
+

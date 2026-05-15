@@ -1,0 +1,8 @@
+{
+  "name": "sample-enrichment",
+  "version": "0.1.0",
+  "module": "sample_enrichment.plugin",
+  "dependencies": [],
+  "description": "Adds a lightweight enrichment stage for demonstration purposes."
+}
+

@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: theme("fontFamily.body");
+  color: #1f2933;
+  background:
+    radial-gradient(circle at top left, rgba(181, 83, 45, 0.22), transparent 25%),
+    linear-gradient(135deg, #f8f1df, #e9f0ea 60%, #dfe9ec);
+}
+
+.panel {
+  @apply rounded-2xl border border-black/10 bg-white/80 p-6 shadow-lg backdrop-blur-sm;
+}
+

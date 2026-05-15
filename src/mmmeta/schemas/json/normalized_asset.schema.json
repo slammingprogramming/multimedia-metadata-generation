@@ -1,0 +1,60 @@
+{
+  "title": "NormalizedAssetMetadata",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "default": "1.0.0"
+    },
+    "asset_id": {
+      "type": ["string", "null"]
+    },
+    "path": {
+      "type": "string"
+    },
+    "media_type": {
+      "type": "string"
+    },
+    "mime_type": {
+      "type": "string"
+    },
+    "hashes": {
+      "type": "object"
+    },
+    "existing_metadata": {
+      "type": "object"
+    },
+    "technical": {
+      "type": "object"
+    },
+    "textual": {
+      "type": "object"
+    },
+    "ai_generated": {
+      "type": "object"
+    },
+    "timelines": {
+      "type": "array"
+    },
+    "embeddings": {
+      "type": "array"
+    },
+    "provenance": {
+      "type": "array"
+    },
+    "generation_history": {
+      "type": "array"
+    },
+    "processing_history": {
+      "type": "array"
+    },
+    "relationships": {
+      "type": "array"
+    },
+    "audit_log": {
+      "type": "array"
+    }
+  },
+  "required": ["path", "media_type", "mime_type"]
+}
+

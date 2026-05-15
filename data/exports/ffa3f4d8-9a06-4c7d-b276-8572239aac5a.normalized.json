@@ -1,0 +1,78 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "asset_id": "ffa3f4d8-9a06-4c7d-b276-8572239aac5a",
+    "path": "C:\\Users\\natur\\AppData\\Local\\Temp\\pytest-of-natur\\pytest-1\\test_ingest_and_process0\\clip.srt",
+    "media_type": "subtitle",
+    "mime_type": "text/plain",
+    "hashes": {
+      "sha256": "cb59d30ad063273d50a14b561729f24a7c06bb9b7c01d0d2d9fe81c3535ab405"
+    },
+    "existing_metadata": {},
+    "technical": {
+      "subtitle": {
+        "segment_count": 1,
+        "language": "unknown",
+        "segments": [
+          {
+            "start_seconds": 0.0,
+            "end_seconds": 1.0,
+            "text": "metadata test",
+            "speaker": null,
+            "labels": [],
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    "textual": {
+      "transcript": "metadata test"
+    },
+    "ai_generated": {},
+    "timelines": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.0,
+        "text": "metadata test",
+        "speaker": null,
+        "labels": [],
+        "metadata": {}
+      }
+    ],
+    "embeddings": [
+      {
+        "record_id": "95e351c7-1875-432c-8d9b-78b8bace03ee",
+        "provider_name": "heuristic",
+        "model_name": "heuristic-v1",
+        "dimension": 32,
+        "reference_type": "chunk",
+        "reference_id": "ffa3f4d8-9a06-4c7d-b276-8572239aac5a:chunk:0"
+      }
+    ],
+    "provenance": [
+      {
+        "source": "file",
+        "path": "C:\\Users\\natur\\AppData\\Local\\Temp\\pytest-of-natur\\pytest-1\\test_ingest_and_process0\\clip.srt",
+        "extractor": "subtitle_parser",
+        "provider": null,
+        "model": null,
+        "confidence": null,
+        "timestamp": null
+      }
+    ],
+    "generation_history": [],
+    "processing_history": [
+      {
+        "step": "normalize",
+        "status": "completed",
+        "duration_ms": null,
+        "details": {
+          "path": "C:\\Users\\natur\\AppData\\Local\\Temp\\pytest-of-natur\\pytest-1\\test_ingest_and_process0\\clip.srt"
+        },
+        "created_at": null
+      }
+    ],
+    "relationships": [],
+    "audit_log": []
+  }
+]

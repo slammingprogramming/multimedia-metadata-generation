@@ -1,0 +1,78 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "asset_id": "d7a8cff5-5e3a-402c-9df6-3c842b415f90",
+    "path": "C:\\Users\\natur\\AppData\\Local\\Temp\\pytest-of-natur\\pytest-1\\test_search_returns_ingested_a0\\searchable.srt",
+    "media_type": "subtitle",
+    "mime_type": "text/plain",
+    "hashes": {
+      "sha256": "b487acc9aa69127dd9d8d04e6a6f410f3a7a25ebf2d0e6bdedeeddfb40f3e5f2"
+    },
+    "existing_metadata": {},
+    "technical": {
+      "subtitle": {
+        "segment_count": 1,
+        "language": "unknown",
+        "segments": [
+          {
+            "start_seconds": 0.0,
+            "end_seconds": 1.0,
+            "text": "archive discovery",
+            "speaker": null,
+            "labels": [],
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    "textual": {
+      "transcript": "archive discovery"
+    },
+    "ai_generated": {},
+    "timelines": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.0,
+        "text": "archive discovery",
+        "speaker": null,
+        "labels": [],
+        "metadata": {}
+      }
+    ],
+    "embeddings": [
+      {
+        "record_id": "a38315f3-ca0d-448b-a0e7-eff5155be43f",
+        "provider_name": "heuristic",
+        "model_name": "heuristic-v1",
+        "dimension": 32,
+        "reference_type": "chunk",
+        "reference_id": "d7a8cff5-5e3a-402c-9df6-3c842b415f90:chunk:0"
+      }
+    ],
+    "provenance": [
+      {
+        "source": "file",
+        "path": "C:\\Users\\natur\\AppData\\Local\\Temp\\pytest-of-natur\\pytest-1\\test_search_returns_ingested_a0\\searchable.srt",
+        "extractor": "subtitle_parser",
+        "provider": null,
+        "model": null,
+        "confidence": null,
+        "timestamp": null
+      }
+    ],
+    "generation_history": [],
+    "processing_history": [
+      {
+        "step": "normalize",
+        "status": "completed",
+        "duration_ms": null,
+        "details": {
+          "path": "C:\\Users\\natur\\AppData\\Local\\Temp\\pytest-of-natur\\pytest-1\\test_search_returns_ingested_a0\\searchable.srt"
+        },
+        "created_at": null
+      }
+    ],
+    "relationships": [],
+    "audit_log": []
+  }
+]
